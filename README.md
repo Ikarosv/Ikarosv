@@ -1,81 +1,58 @@
-## Hello!! I'm Ikaro Vieira 👋
+# Olá, sou Ikaro Vieira! 👋
 
-  - **Full-stack developer**;
-  - **Game Dev Hobby**;
+**Desenvolvedor Full-Stack | Dados, Automação e Inteligência Artificial**
 
-##
+Salvador, Bahia, Brasil · Estudante de Ciência e Tecnologia na UFBA
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ikarosv&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ikarosv&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
-  
+[Portfólio](https://ikarosv.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ikaro-vieira/) · [E-mail](mailto:ikarovieiraa@gmail.com)
 
+---
 
-##
+### Sobre mim
 
-### Skills
+Desenvolvo aplicações web, APIs, pipelines de dados e automações para resolver problemas reais. Atualmente sou jovem aprendiz na **Neoenergia**, onde atuo com monitoramento operacional, integração de dados e automação de processos. Também participei de pesquisa em inteligência artificial na UFBA, trabalhando com preparação de dados, fine-tuning e avaliação de modelos.
 
-#### Front-end
+Tenho interesse em engenharia de software, engenharia de dados, IA aplicada e desenvolvimento de ferramentas. Nas horas livres, desenvolvo jogos 2D e ferramentas de criação de personagens.
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) 
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) 
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Nuxtjs](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxtdotjs&logoColor=#00DC82)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
+### Tecnologias
 
-### Back-end
-![Express](https://img.shields.io/badge/express-0d1117?style=for-the-badge&logo=express&logoColor=white)
-![Nestjs](https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Fastify](https://img.shields.io/badge/fastify-black?style=for-the-badge&logo=fastify&logoColor=white)
+| Área | Tecnologias |
+| --- | --- |
+| Linguagens | Python, TypeScript, JavaScript, Java, C#, PHP, GDScript |
+| Desenvolvimento web | React, Next.js, Node.js, NestJS, Express, Fastify, Django, Spring Boot, Tailwind CSS |
+| Dados e bancos | PostgreSQL, MySQL, MongoDB, SQL, Pandas, SAP HANA |
+| Automação | Power Automate, n8n, SharePoint, Microsoft Teams, integração via APIs |
+| IA e machine learning | PyTorch, scikit-learn, fine-tuning, pré-processamento de dados, RAG, Weights & Biases |
+| Engenharia de software | Git, GitHub, Docker, REST, testes (Jest, Pytest, JUnit), Scrum e Kanban |
+| Game dev (projetos pessoais) | Godot, GDScript, Unity, C#, Blender |
 
-#### Languanges
+### Projetos em destaque
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-<!-- ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) -->
-<!-- ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) -->
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white)
+| Projeto | O que desenvolvi |
+| --- | --- |
+| [ANS Data Pipeline](https://github.com/Ikarosv/ans-data-pipeline) | Coleta automatizada de dados financeiros trimestrais da ANS em Python, com descoberta dinâmica de arquivos e download em streaming. Em desenvolvimento. |
+| [FinanceAI](https://github.com/Ikarosv/FinanceAi) | Protótipo de aplicação de finanças pessoais, com API Django REST, transações, categorias e análise de gastos com IA. |
+| [Agrix](https://github.com/Ikarosv/Agrix) | API de gestão agrícola com Java, Spring Boot, MySQL, Maven e Docker. |
+| [Localizador de Museus](https://github.com/Ikarosv/Localizador-de-Museus-Java) | API REST em Java/Spring Boot para localizar museus por cidade ou proximidade geográfica. |
+| [Blogs API](https://github.com/Ikarosv/blogs-api) | API REST para gerenciamento de artigos, utilizando Node.js, Express e Sequelize. |
+| [NeoDeep](https://github.com/Ikarosv/Neodeep) | Jogo sandbox 2D em Godot, com exploração, combate, crafting e persistência; projeto pessoal em desenvolvimento. |
 
-#### Database
+### Experiência e pesquisa
 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postgres](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+- **Neoenergia:** automações de processos e integração de dados com Python, SAP, Power Automate, SharePoint e Teams; desenvolvimento de painel de acompanhamento operacional.
+- **NEMPA / UFBA — Boltz-1 (2026):** colaboração em pesquisa de predição estrutural de complexos MHC-peptídeo, envolvendo pipeline Python/gemmi, pré-processamento, fine-tuning em GPUs A100, experimentos com Weights & Biases e avaliação com DockQ e pLDDT.
 
-#### Tests
+### Formação
 
-![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white)
-![Mocha](https://img.shields.io/badge/mocha.js-323330?style=for-the-badge&logo=mocha&logoColor=Brown)
-![Chai](https://img.shields.io/badge/chai.js-323330?style=for-the-badge&logo=chai&logoColor=red)
-![Sinon](https://img.shields.io/badge/sinon.js-323330?style=for-the-badge&logo=sinon)
+- **UFBA** — Bacharelado Interdisciplinar em Ciência e Tecnologia (em andamento).
+- **Trybe** — Desenvolvimento Web Full-Stack, concluído em 2023.
+- **IFBA / CEPEDI — Conecta e Capacita** — Desenvolvimento de Software em Python (144h, 2025–2026).
+- **SENAC Bahia** — Programador Web (240h, 2021–2022).
 
-### Contact
+---
 
-<a href = "mailto:ikarovieiraa@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- <a href="https://www.linkedin.com/in/ikaro-vieira" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+### English
 
-##
+I'm a full-stack software developer and Science & Technology student at UFBA, based in Salvador, Brazil. My professional experience includes process automation and operational data solutions at Neoenergia, as well as applied machine learning research at UFBA. I enjoy building practical software, APIs, data pipelines, and tools. I also work on game development as a personal interest.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Ikarosv/Ikarosv/blob/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Ikarosv/Ikarosv/blob/output/github-snake.svg">
-  <img alt="github-snake" src="https://github.com/Ikarosv/Ikarosv/blob/output/github-snake-dark.svg">
-</picture>
-
-###
-
-<div align="center">
-<h4>Número de visitas :heart:</h4>
-
-<p><img alingn="center" src="https://profile-counter.glitch.me/Ikarosv/count.svg" />
-</p>
-</div>
+**Open to opportunities in software development, data engineering, automation and applied AI.**
