@@ -1,58 +1,150 @@
-# Olá, sou Ikaro Vieira! 👋
+<div align="center">
 
-**Desenvolvedor Full-Stack | Dados, Automação e Inteligência Artificial**
+# Ikaro Vieira 👋
 
-Salvador, Bahia, Brasil · Estudante de Ciência e Tecnologia na UFBA
+**Desenvolvedor Full-Stack · Dados · Automação · Inteligência Artificial**
 
-[Portfólio](https://ikarosv.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ikaro-vieira/) · [E-mail](mailto:ikarovieiraa@gmail.com)
+Salvador, Bahia, Brasil · Ciência e Tecnologia — UFBA
+
+<a href="https://ikarosv.vercel.app"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-0F766E?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/ikaro-vieira/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:ikarovieiraa@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-475569?style=for-the-badge&logo=gmail&logoColor=white"></a>
+
+</div>
 
 ---
 
-### Sobre mim
+## Sobre mim
 
-Desenvolvo aplicações web, APIs, pipelines de dados e automações para resolver problemas reais. Atualmente sou jovem aprendiz na **Neoenergia**, onde atuo com monitoramento operacional, integração de dados e automação de processos. Também participei de pesquisa em inteligência artificial na UFBA, trabalhando com preparação de dados, fine-tuning e avaliação de modelos.
+Desenvolvo aplicações web, APIs, pipelines de dados e automações para resolver problemas reais. Atualmente sou jovem aprendiz na **Neoenergia**, onde atuo com monitoramento operacional, integração de dados e automação de processos.
 
-Tenho interesse em engenharia de software, engenharia de dados, IA aplicada e desenvolvimento de ferramentas. Nas horas livres, desenvolvo jogos 2D e ferramentas de criação de personagens.
+Também participei de pesquisa em IA na **UFBA**, trabalhando com preparação de dados, fine-tuning e avaliação de modelos. Tenho interesse em engenharia de software, engenharia de dados, IA aplicada e desenvolvimento de ferramentas. Nas horas livres, desenvolvo jogos 2D e ferramentas de criação de personagens.
 
-### Tecnologias
+## Stack tecnológica
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
 | Área | Tecnologias |
-| --- | --- |
-| Linguagens | Python, TypeScript, JavaScript, Java, C#, PHP, GDScript |
-| Desenvolvimento web | React, Next.js, Node.js, NestJS, Express, Fastify, Django, Spring Boot, Tailwind CSS |
-| Dados e bancos | PostgreSQL, MySQL, MongoDB, SQL, Pandas, SAP HANA |
-| Automação | Power Automate, n8n, SharePoint, Microsoft Teams, integração via APIs |
-| IA e machine learning | PyTorch, scikit-learn, fine-tuning, pré-processamento de dados, RAG, Weights & Biases |
-| Engenharia de software | Git, GitHub, Docker, REST, testes (Jest, Pytest, JUnit), Scrum e Kanban |
-| Game dev (projetos pessoais) | Godot, GDScript, Unity, C#, Blender |
+| :--- | :--- |
+| **Linguagens** | Python · TypeScript · JavaScript · Java · C# · PHP · GDScript |
+| **Web & APIs** | React · Next.js · Node.js · NestJS · Express · Fastify · Django · Spring Boot · Tailwind CSS |
+| **Dados & bancos** | PostgreSQL · MySQL · MongoDB · SQL · Pandas · SAP HANA |
+| **Automação** | Power Automate · n8n · SharePoint · Microsoft Teams · integração via APIs |
+| **IA & ML** | PyTorch · scikit-learn · fine-tuning · pré-processamento · RAG · Weights & Biases |
+| **Engenharia** | Git · GitHub · Docker · REST · Jest · Pytest · JUnit · Scrum · Kanban |
+| **Game dev (pessoal)** | Godot · GDScript · Unity · C# · Blender |
 
-### Projetos em destaque
+## Projetos em destaque
 
-| Projeto | O que desenvolvi |
-| --- | --- |
-| [ANS Data Pipeline](https://github.com/Ikarosv/ans-data-pipeline) | Coleta automatizada de dados financeiros trimestrais da ANS em Python, com descoberta dinâmica de arquivos e download em streaming. Em desenvolvimento. |
-| [FinanceAI](https://github.com/Ikarosv/FinanceAi) | Protótipo de aplicação de finanças pessoais, com API Django REST, transações, categorias e análise de gastos com IA. |
-| [Agrix](https://github.com/Ikarosv/Agrix) | API de gestão agrícola com Java, Spring Boot, MySQL, Maven e Docker. |
-| [Localizador de Museus](https://github.com/Ikarosv/Localizador-de-Museus-Java) | API REST em Java/Spring Boot para localizar museus por cidade ou proximidade geográfica. |
-| [Blogs API](https://github.com/Ikarosv/blogs-api) | API REST para gerenciamento de artigos, utilizando Node.js, Express e Sequelize. |
-| [NeoDeep](https://github.com/Ikarosv/Neodeep) | Jogo sandbox 2D em Godot, com exploração, combate, crafting e persistência; projeto pessoal em desenvolvimento. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Experiência e pesquisa
+### [ANS Data Pipeline](https://github.com/Ikarosv/ans-data-pipeline)
 
-- **Neoenergia:** automações de processos e integração de dados com Python, SAP, Power Automate, SharePoint e Teams; desenvolvimento de painel de acompanhamento operacional.
-- **NEMPA / UFBA — Boltz-1 (2026):** colaboração em pesquisa de predição estrutural de complexos MHC-peptídeo, envolvendo pipeline Python/gemmi, pré-processamento, fine-tuning em GPUs A100, experimentos com Weights & Biases e avaliação com DockQ e pLDDT.
+`Python` `Engenharia de dados` `ETL`
 
-### Formação
+Coleta automatizada de dados financeiros trimestrais da ANS, com descoberta dinâmica de arquivos e download em streaming.
 
-- **UFBA** — Bacharelado Interdisciplinar em Ciência e Tecnologia (em andamento).
-- **Trybe** — Desenvolvimento Web Full-Stack, concluído em 2023.
-- **IFBA / CEPEDI — Conecta e Capacita** — Desenvolvimento de Software em Python (144h, 2025–2026).
-- **SENAC Bahia** — Programador Web (240h, 2021–2022).
+**Em desenvolvimento**
+
+</td>
+<td width="50%" valign="top">
+
+### [FinanceAI](https://github.com/Ikarosv/FinanceAi)
+
+`Python` `Django REST` `IA`
+
+Protótipo de aplicação de finanças pessoais, com API para transações, categorias e análise de gastos com IA.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Agrix](https://github.com/Ikarosv/Agrix)
+
+`Java` `Spring Boot` `MySQL`
+
+API de gestão agrícola com Maven e Docker.
+
+</td>
+<td width="50%" valign="top">
+
+### [Localizador de Museus](https://github.com/Ikarosv/Localizador-de-Museus-Java)
+
+`Java` `Spring Boot` `REST`
+
+API para localizar museus por cidade ou proximidade geográfica.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Blogs API](https://github.com/Ikarosv/blogs-api)
+
+`Node.js` `Express` `Sequelize`
+
+API REST para gerenciamento de artigos.
+
+</td>
+<td width="50%" valign="top">
+
+### [NeoDeep](https://github.com/Ikarosv/Neodeep)
+
+`Godot` `GDScript` `Game dev`
+
+Jogo sandbox 2D com exploração, combate, crafting e persistência.
+
+**Projeto pessoal em desenvolvimento**
+
+</td>
+</tr>
+</table>
+
+[Ver todos os repositórios →](https://github.com/Ikarosv?tab=repositories)
+
+## Experiência & pesquisa
+
+**Neoenergia · Jovem Aprendiz**
+
+- Automação de processos e integração de dados com Python, SAP, Power Automate, SharePoint e Teams.
+- Desenvolvimento de painel de acompanhamento operacional.
+
+**NEMPA / UFBA · Pesquisa Boltz-1 (2026)**
+
+- Colaboração em pesquisa de predição estrutural de complexos MHC-peptídeo.
+- Pipeline Python/gemmi, pré-processamento e fine-tuning em GPUs A100.
+- Experimentos com Weights & Biases e avaliação com DockQ e pLDDT.
+
+## Formação
+
+| Instituição | Formação |
+| :--- | :--- |
+| **UFBA** | Bacharelado Interdisciplinar em Ciência e Tecnologia — em andamento |
+| **Trybe** | Desenvolvimento Web Full-Stack — 2023 |
+| **IFBA / CEPEDI — Conecta e Capacita** | Desenvolvimento de Software em Python — 144h, 2025–2026 |
+| **SENAC Bahia** | Programador Web — 240h, 2021–2022 |
 
 ---
 
-### English
+## English
 
 I'm a full-stack software developer and Science & Technology student at UFBA, based in Salvador, Brazil. My professional experience includes process automation and operational data solutions at Neoenergia, as well as applied machine learning research at UFBA. I enjoy building practical software, APIs, data pipelines, and tools. I also work on game development as a personal interest.
 
+<div align="center">
+
 **Open to opportunities in software development, data engineering, automation and applied AI.**
+
+[Portfolio](https://ikarosv.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ikaro-vieira/)
+
+</div>
