@@ -135,6 +135,15 @@ Jogo sandbox 2D com exploração, combate, crafting e persistência.
 | **IFBA / CEPEDI — Conecta e Capacita** | Desenvolvimento de Software em Python — 144h, 2025–2026 |
 | **SENAC Bahia** | Programador Web — 240h, 2021–2022 |
 
+## Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ikarosv/Ikarosv/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ikarosv/Ikarosv/output/github-snake.svg">
+  <img alt="Cobrinha animada percorrendo o gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/Ikarosv/Ikarosv/output/github-snake.svg">
+</picture>
+
+
 ---
 
 ## English
